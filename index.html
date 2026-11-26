@@ -81,8 +81,8 @@
   <script>
     const DEMO = "https://youtu.be/G1ReKwM7EPs";
     const SITE = "https://www.caboguestsolutions.com";
-    const START = new Date(2026, 10, 23);
-    const KEY = "cgs-desk-v2";
+    const START = new Date(2026, 10, 30);
+    const KEY = "cgs-desk-v3";
     const hotels = [
       ["brew", "The Adventure Brew Hostel", "tabh.gerencia@gmail.com", "Gerente", 1, "The inbox is already the manager."],
       ["rover", "Wild Rover Hostel", "wrlp@wildroverhostels.com", "Gerente General", 1, "Use this address. The old lapaz@ address is dead."],
@@ -91,11 +91,41 @@
       ["stannum", "Stannum Boutique Hotel", "ventas1@stannumhotels.com", "Gerente General", 1, "A commercial inbox. Ask them to pass it to the manager."],
       ["mitru-x", "Mitru Express", "info@mitruexpress.com", "Gerente General", 1, "Miraflores. Send this before Mitru Sur."],
       ["mitru-s", "Hotel Mitru Sur", "reservas@hotelmitrusur.com", "Gerente General", 1, "Calacoto. Same owners as the Express."],
-      ["gloria", "Hotel Gloria", "reservas@hotelgloria.com.bo", "Gerente General", 2, "A group. Only after the first seven."],
+      ["naira", "Hostal Naira", "info@hostalnaira.com", "Gerente", 1, "On their Facebook page. Sagárnaga."],
+      ["sagarnaga", "Hotel Sagarnaga", "info@hotel-sagarnaga.com", "Gerente", 1, "On their Facebook page."],
+      ["qantu", "Qantu Hotel", "qantuhotel@gmail.com", "Gerente", 1, "On their Facebook page. Illampu."],
+      ["lobo", "El Lobo Hostal", "hostalellobo@gmail.com", "Gerente", 1, "On their Facebook page."],
+      ["blanquita", "Hostal Blanquita", "hostalblanquita.lp@gmail.com", "Gerente", 1, "On their Facebook page."],
+      ["nova", "Hotel Nova", "novahotellapaz@gmail.com", "Gerente", 1, "On their Facebook page. By the bus terminal."],
+      ["rooftop", "The Rooftop Hostel", "therooftopbolivia1@gmail.com", "Gerente", 1, "On their Facebook page."],
+      ["fusion", "Casa Fusión", "reservas@casafusion.com.bo", "Gerente", 1, "On their booking page. Sopocachi."],
+      ["brisas", "Hotel Las Brisas", "hotel.brisas@hotmail.com", "Gerente", 1, "On their Facebook page."],
+      ["europa", "Hotel Europa", "contacto@hoteleuropa.com.bo", "Gerente General", 1, "On their Facebook page."],
+      ["rey", "Hotel Rey Palace", "ventas@reypalacehotel.com", "Gerente", 1, "The sales address on their Facebook page."],
+      ["panamerican", "Hotel Panamerican", "info@hotel-panamerican.com", "Gerente", 1, "On their Facebook page."],
+      ["rennova", "Hotel Rennova", "info@hotelrennova.com", "Gerente", 1, "On their Facebook page. Calacoto."],
+      ["met", "Met Hotel", "reservas@metlapaz.com", "Gerente", 1, "On their own website."],
+      ["presidente", "Hotel Presidente", "contacto@hotelpresidente.com.bo", "Gerente General", 1, "On their contact page."],
+      ["calacoto", "Hotel Calacoto", "reservas@hotelcalacoto.com", "Gerente", 1, "On their website."],
+      ["eldorado", "Hotel Eldorado", "info@hoteleldorado.net", "Gerente", 1, "On their contact page."],
+      ["oberland", "Hotel Oberland", "info@h-oberland.com", "Gerente", 1, "On their website. Mallasa, and they have a restaurant."],
+      ["gloria", "Hotel Gloria", "reservas@hotelgloria.com.bo", "Gerente General", 2, "A group. La Paz house only."],
       ["rosario", "Hotel Rosario", "reservas@gruporosario.travel", "Gerente General", 2, "Covers Centro and Sur. This is the booking office."],
       ["camino", "Suites Camino Real", "suites@caminoreal.com.bo", "Gerente General", 2, "A group hotel. A longer sale."],
       ["atix", "Atix Hotel", "info@atixhotel.com", "Gerente General", 2, "Calacoto. Send after the independents."],
-      ["casa", "Casa Grande", "hotel@casa-grande.com.bo", "Gerente General", 2, "A group. Last on this list."]
+      ["casa", "Casa Grande", "hotel@casa-grande.com.bo", "Gerente General", 2, "A group. Last of the groups."],
+      ["loki", "Loki Hostel La Paz", "la_paz@lokihostel.com", "Gerente", 2, "The La Paz address, not the Peru inbox. Skip if it bounces."],
+      ["apart", "Camino Real Aparthotel", "reservas@caminorealaparthotel-spa.com", "Gerente", 2, "Different house from the Suites. Skip if it bounces."],
+      ["delfines", "Los Delfines", "info@losdelfines.bo", "Gerente", 2, "Published listing. Skip if it bounces."],
+      ["davina", "Eurotel Davina", "reservas@davinahotel.com", "Gerente", 2, "Miraflores. Published listing. Skip if it bounces."],
+      ["fuentes", "Hotel Fuentes", "reservas@hotelfuentes.com.bo", "Gerente", 2, "Published listing. Skip if it bounces."],
+      ["avenida", "Hotel Avenida", "bolivia@hotelavenida.com.bo", "Gerente", 2, "Published listing. Skip if it bounces."],
+      ["madre", "Hotel Madre Tierra", "reservas@hotelmadretierra.com", "Gerente", 2, "Published listing. Skip if it bounces."],
+      ["pancaira", "Hostal Pancaira", "reservas@hostalpancaira.com", "Gerente", 2, "Published listing. Skip if it bounces."],
+      ["alcala", "Alcalá Apart Hotel", "info@alcalapartamentos.com", "Gerente", 2, "On the tourism registry."],
+      ["perla", "Hostal Perla Negra", "hostalperlanegra@hotmail.com", "Gerente", 2, "On the tourism registry. Skip if it bounces."],
+      ["mitru-c", "Hotel Mitru Centro", "reservas@hotelnclapaz.com", "Gerente General", 2, "The centre house. Different address from Express and Sur."],
+      ["passport", "Bolivian Passport Hotel", "info@bolivianpassporthotel.com", "Gerente", 2, "Published listing. Skip if it bounces."]
     ].map(([id, name, email, role, wave, note]) => ({ id, name, email, role, wave, note }));
 
     const weeks = [
@@ -212,9 +242,9 @@
       const wrap = el("<section></section>");
       const k = kind(showing);
       if (index < 0) {
-        wrap.append(el(`<p class="meta">Starts Monday 23 November</p>`));
+        wrap.append(el(`<p class="meta">Starts Monday 30 November</p>`));
         wrap.append(el(`<h2>Not yet</h2>`));
-        wrap.append(el(`<p class="lede">Day 1 is Monday 23 November. Nothing goes out before then. The old list has been cleared.</p>`));
+        wrap.append(el(`<p class="lede">Day 1 is Monday 30 November. Nothing goes out before then. The list has been cleared and reset.</p>`));
         return wrap;
       }
       wrap.append(el(`<p class="meta">${index > 29 ? "Month complete" : "Day " + (showing + 1) + " of 30"}</p>`));
